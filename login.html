@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>الحساب - تسجيل / إنشاء</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container-row">
+      <div class="logo">📚 مكتبة الروايات</div>
+      <div class="menu-toggle" id="menuToggleAccount">☰</div>
+      <nav id="navAcc" class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="mystery.html">Mystery</
+
+a></li>
+          <li><a href="romance.html">Romance</a></li>
+          <li><a href="adventure.html">Adventure</a></li>
+          <li><a href="fantasy.html">Fantasy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="form-container">
+      <!-- Login form -->
+      <div id="loginBox">
+        <h2>تسجيل الدخول</h2>
+        <form id="loginForm" onsubmit="handleLogin(event)">
+          <label for="loginEmail">البريد الإلكتروني</label>
+
+          <input id="loginEmail" type="email" required>
+
+          <label for="loginPass">كلمة المرور</label>
+          <input id="loginPass" type="password" minlength="6" required>
+
+          <button type="submit">دخول</button>
+        </form>
+        <p class="small">ليس لديك حساب؟ <a href="#" onclick="showRegister()">إنشاء حساب</a></p>
+      </div>
+
+      <!-- Register form -->
+      <div id="registerBox" style="display:none;">
+        <h2>إنشاء حساب</h2>
+        <form id="registerForm" onsubmit="handleRegister(event)">
+
+          <label for="regEmail">البريد الإلكتروني</label>
+          <input id="regEmail" type="email" required>
+
+          <label for="regPass">كلمة المرور</label>
+          <input id="regPass" type="password" minlength="6" required>
+
+          <label for="regConfirm">تأكيد كلمة المرور</label>
+          <input id="regConfirm" type="password" minlength="6" required>
+
+          <button type="submit">إنشاء</button>
+        </form>
+        <p class="small">لديك حساب؟ <a href="#" onclick="showLogin()">تسجيل الدخول</a></p>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="js/java.js"></script>
+</body>
+</html>
